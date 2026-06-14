@@ -1,0 +1,394 @@
+{
+  "uuid": "2a823d847f43ef0f1580680058683121",
+  "path": "Offline/EVSE-I",
+  "name": "EVSE-I",
+  "content": "",
+  "created_at": "2024-09-16 17:17:28",
+  "updated_at": "2024-10-17 17:52:33",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "9231fc15e3921d1e8ea57d094f65e4f6",
+      "title": "EVSE MK-1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "0e2163d0be53415f9456bccf096a7cce": 1,
+        "f03130c694224c5c93558d695f214f26": 2,
+        "813d3ba9e0a549ac8605f517df65d521": 1,
+        "cb280c0f5b1a4d2abe3f8baeb1b04472": 1,
+        "a0ed683de0bd46baa375386b4789b09f": 1,
+        "36244162d61b465eaf0821f0e409f729": 4,
+        "8b2500493ff5432d9a194f5867f0ac37": 1,
+        "dbbd67e6b5844eb79d71672cc6c84c7b": 3,
+        "ebb07f2e28074c89b891a1410208e683": 5,
+        "cf4fa8b23944497c92be169b6344ffd8": 2,
+        "f841d847e7e148dbbac1a846468bcf85": 1,
+        "7c56fa8093ff42f4b77fcccf78e5d3fb": 2,
+        "a2d416db17ee42bf9584dfa76d37f6e9": 7,
+        "1ed449fdaeb1444abc20253438352257": 6,
+        "b1d40f6fdeaf4a73bf771768aaec2e46": 1,
+        "cf075d514ebc4b5eb6e3df0b26bae47b": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "0.1uF",
+          5,
+          "C1206",
+          "C1,C2,C3,C5,C8",
+          {
+            "Supplier": "Digi-Key",
+            "Manufacturer Part": "C1206C104K5RAC7800",
+            "Manufacturer": "KEMET",
+            "Supplier Part": "399-C1206C104K5RAC7800CT-ND",
+            "Link": "https://www.digikey.ca/en/products/detail/kemet/C1206C104K5RAC7800/411248",
+            "spiceSymbolName": "C1206C104K5RAC7800",
+            "puuid": "7bdec8012728462a85919a4d0d033579",
+            "uuid": "ebb07f2e28074c89b891a1410208e683"
+          }
+        ],
+        [
+          "100uF",
+          1,
+          "CAP-TH_BD6.3-P2.50-D1.0-FD",
+          "C4",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Supplier Part": "C384623",
+            "Manufacturer": "null",
+            "Manufacturer Part": "RGA101M1EBK-0611G",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "RGA101M1EBK-0611G",
+            "puuid": "1a9b494b74c34d3b879eb7f824b3824d",
+            "uuid": "f841d847e7e148dbbac1a846468bcf85"
+          }
+        ],
+        [
+          "10uF",
+          2,
+          "CAP-TH_BD5.0-P2.00-D0.8-FD",
+          "C6,C7",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Supplier Part": "C134537",
+            "Manufacturer": "lelon(立隆)",
+            "Manufacturer Part": "RGA100M1HBK-0511G",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "RGA100M1HBK-0511G",
+            "puuid": "3744bcbe1f464b01ae180f32d7d4b0c4",
+            "uuid": "cf4fa8b23944497c92be169b6344ffd8"
+          }
+        ],
+        [
+          "3mm Green TH LED 5600",
+          4,
+          "LED-TH_LED-DP2-2LED",
+          "D1,D2,D3,D4",
+          {
+            "Supplier": "Digi-Key",
+            "Manufacturer": "VccLite",
+            "Manufacturer Part": "5600",
+            "Supplier Part": "L20325-ND",
+            "link": "https://vcclite.com/product/5602f5-5v/",
+            "Contributor": "angelina.t1832",
+            "spiceSymbolName": "3mm Green TH LED 5600",
+            "puuid": "4faf147de12449b3ba781676e06322db",
+            "uuid": "36244162d61b465eaf0821f0e409f729"
+          }
+        ],
+        [
+          "OJS-SS-105HEF, 00000",
+          2,
+          "OJS-SS-105HEF, 00000",
+          "K1,K2",
+          {
+            "Manufacturer": "TE Connectivity",
+            "Manufacturer Part": "OJS-SS-105HEF, 00000",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7016488",
+            "link": "",
+            "Contributor": "dennis_use",
+            "spiceSymbolName": "OJS-SS-105HEF, 00000",
+            "puuid": "9640c13c27154b33898bc07172cadd8f",
+            "uuid": "f03130c694224c5c93558d695f214f26"
+          }
+        ],
+        [
+          "IRM-05-12",
+          1,
+          "CONVERTER_ACDC_MEANWELL_IRM-05-XX_THT",
+          "PS1",
+          {
+            "Contributor": "alexshahray",
+            "spiceSymbolName": "IRM-05-12",
+            "Manufacturer Part": "",
+            "puuid": "82e642348df04dddb55d4c539cefcea1",
+            "uuid": "813d3ba9e0a549ac8605f517df65d521"
+          }
+        ],
+        [
+          "2N5551-TA",
+          2,
+          "TO-92-3_L4.8-W3.7-P2.54-L",
+          "Q1,Q2",
+          {
+            "Contributor": "LCSC",
+            "Supplier Part": "C154960",
+            "Supplier": "LCSC",
+            "Manufacturer": "CJ(江苏长电/长晶)",
+            "Manufacturer Part": "2N5551-TA",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "2N5551-TA",
+            "puuid": "619489e674074de888fe8dd8f6b9799e",
+            "uuid": "7c56fa8093ff42f4b77fcccf78e5d3fb"
+          }
+        ],
+        [
+          "RT1206FRD07100KL",
+          5,
+          "RESC3116X65N",
+          "R1,R2,R6,R14,R15",
+          {
+            "Contributor": "Oviatis 2022",
+            "spiceSymbolName": "RT1206FRD07100KL",
+            "Manufacturer Part": "",
+            "puuid": "9308a650dffb4fe5aed2ab02246b05af",
+            "uuid": "1ed449fdaeb1444abc20253438352257"
+          }
+        ],
+        [
+          "RT1206FRE071KL 1K",
+          7,
+          "RESC3116X65N",
+          "R3,R7,R8,R9,R10,R11,R12",
+          {
+            "Contributor": "Rex Roshan",
+            "spiceSymbolName": "RT1206FRE071KL",
+            "Manufacturer Part": "",
+            "puuid": "3b3b94939df54ff79b2b8cbef4afdacc",
+            "uuid": "a2d416db17ee42bf9584dfa76d37f6e9"
+          }
+        ],
+        [
+          "300kΩ",
+          1,
+          "R1206",
+          "R4",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Supplier Part": "C705079",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "RT1206FRE07300KL",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "RT1206FRE07300KL",
+            "puuid": "8e9b1be4bcb6420dbd1d09bf04b02792",
+            "uuid": "b1d40f6fdeaf4a73bf771768aaec2e46"
+          }
+        ],
+        [
+          "RT1206FRD07220KL",
+          1,
+          "RESC3116X65N",
+          "R5",
+          {
+            "Contributor": "Oviatis 2022",
+            "spiceSymbolName": "RT1206FRD07100KL",
+            "Manufacturer Part": "",
+            "puuid": "9308a650dffb4fe5aed2ab02246b05af",
+            "uuid": "1ed449fdaeb1444abc20253438352257"
+          }
+        ],
+        [
+          "300Ω",
+          1,
+          "R1206",
+          "R13",
+          {
+            "Supplier": "LCSC",
+            "Supplier Part": "C872690",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "RT1206FRE07300RL",
+            "JLCPCB Part Class": "Extended Part",
+            "Contributor": "lcsc",
+            "spiceSymbolName": "RT1206FRE07300RL",
+            "puuid": "8e9b1be4bcb6420dbd1d09bf04b02792",
+            "uuid": "cf075d514ebc4b5eb6e3df0b26bae47b"
+          }
+        ],
+        [
+          "TLV1805QDBVRQ1",
+          1,
+          "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+          "U1",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2862164",
+            "Manufacturer": "TI(德州仪器)",
+            "Manufacturer Part": "TLV1805QDBVRQ1",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "TLV1805QDBVRQ1",
+            "puuid": "f3d2a2ecf658447dac746eb15158a989",
+            "uuid": "0e2163d0be53415f9456bccf096a7cce"
+          }
+        ],
+        [
+          "Phoenix-5.0-2P",
+          3,
+          "CONN-TH_1190297",
+          "U2,U3,U5",
+          {
+            "Supplier": "LCSC",
+            "Supplier Part": "C3308983",
+            "Manufacturer": "KEFA(科发)",
+            "Manufacturer Part": "Phoenix Contact",
+            "Contributor": "Gul",
+            "spiceSymbolName": "Phoenix-5.0-2P",
+            "puuid": "8ce523e1673f40afb0abb695b11f6ee4",
+            "uuid": "dbbd67e6b5844eb79d71672cc6c84c7b"
+          }
+        ],
+        [
+          "NKE1215SC",
+          1,
+          "PWRM-TH_NKE1212SC",
+          "U4",
+          {
+            "Supplier": "LCSC",
+            "Supplier Part": "C184400",
+            "Manufacturer": "Murata Electronics",
+            "Manufacturer Part": "NKE1212SC",
+            "Contributor": "LCSC",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "NKE1215SC",
+            "puuid": "a82a9499c73b47898dee26ba97d456f6",
+            "uuid": "cb280c0f5b1a4d2abe3f8baeb1b04472"
+          }
+        ],
+        [
+          "Arduino",
+          1,
+          "UNO_R3;WO ARDUINO UNO",
+          "U6",
+          {
+            "Contributor": "sauve.k.h.p",
+            "sourceId": "frlCUcuMG",
+            "timeStamp": "1456115342",
+            "Supplier Part": "",
+            "Supplier": "",
+            "spiceSymbolName": "Arduino",
+            "Manufacturer Part": "",
+            "puuid": "736c0f9592624a7190a96ab3a0c82aec",
+            "uuid": "a0ed683de0bd46baa375386b4789b09f"
+          }
+        ],
+        [
+          "terminal_TH_2",
+          1,
+          "TERMINAL_TH_2",
+          "U7",
+          {
+            "catid": "20",
+            "link": "",
+            "Contributor": "ss98",
+            "Supplier Part": "",
+            "Supplier": "",
+            "spiceSymbolName": "terminal_TH_2",
+            "Manufacturer Part": "",
+            "puuid": "e2f65b41dbc746c39d6a612abbe82012",
+            "uuid": "8b2500493ff5432d9a194f5867f0ac37"
+          }
+        ]
+      ],
+      "updateTime": 1727695635,
+      "createTime": 1726487248,
+      "histories": [],
+      "created_at": "2024-09-16 17:17:28",
+      "updated_at": "2024-09-30 16:57:15"
+    },
+    {
+      "uuid": "835b37af7694161b2c94d2a2553dd12d",
+      "puuid": "2a823d847f43ef0f1580680058683121",
+      "title": "PCB_EVSE-I",
+      "filename": "PCB_EVSE-I.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "476ee0d14222470fa71a09fc77643901": 5,
+        "0bf4220a8de748799ddc77daa76a15d9": 1,
+        "d2f66c16bbdf44b585172c516d93e279": 2,
+        "4faf147de12449b3ba781676e06322db": 4,
+        "9640c13c27154b33898bc07172cadd8f": 2,
+        "82e642348df04dddb55d4c539cefcea1": 1,
+        "c1a20dad7d1f496d9a395de1494f41b7": 2,
+        "7716f64cf82745e8b149edea623a0d49": 15,
+        "f3d2a2ecf658447dac746eb15158a989": 1,
+        "8ce523e1673f40afb0abb695b11f6ee4": 3,
+        "a82a9499c73b47898dee26ba97d456f6": 1,
+        "736c0f9592624a7190a96ab3a0c82aec": 1,
+        "e2f65b41dbc746c39d6a612abbe82012": 1
+      },
+      "BOM": [],
+      "updateTime": 1727499604,
+      "createTime": 1727419877,
+      "histories": [],
+      "created_at": "2024-09-27 12:21:17",
+      "updated_at": "2024-09-28 10:30:04"
+    },
+    {
+      "uuid": "6d872abf2a555342c5681d4918bc44c1",
+      "puuid": "2a823d847f43ef0f1580680058683121",
+      "title": "PCB_EVSE-I_2",
+      "filename": "PCB_EVSE-I_2.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "7bdec8012728462a85919a4d0d033579": 5,
+        "1a9b494b74c34d3b879eb7f824b3824d": 1,
+        "3744bcbe1f464b01ae180f32d7d4b0c4": 2,
+        "4faf147de12449b3ba781676e06322db": 4,
+        "9640c13c27154b33898bc07172cadd8f": 2,
+        "82e642348df04dddb55d4c539cefcea1": 1,
+        "619489e674074de888fe8dd8f6b9799e": 2,
+        "9308a650dffb4fe5aed2ab02246b05af": 6,
+        "3b3b94939df54ff79b2b8cbef4afdacc": 7,
+        "8e9b1be4bcb6420dbd1d09bf04b02792": 2,
+        "f3d2a2ecf658447dac746eb15158a989": 1,
+        "8ce523e1673f40afb0abb695b11f6ee4": 3,
+        "a82a9499c73b47898dee26ba97d456f6": 1,
+        "736c0f9592624a7190a96ab3a0c82aec": 1,
+        "e2f65b41dbc746c39d6a612abbe82012": 1
+      },
+      "BOM": [],
+      "updateTime": 1729167753,
+      "createTime": 1727676999,
+      "histories": [],
+      "created_at": "2024-09-30 11:46:39",
+      "updated_at": "2024-10-17 17:52:33"
+    }
+  ],
+  "sort": [
+    "9231fc15e3921d1e8ea57d094f65e4f6",
+    "2615dc08d67923605a01730330290dc0"
+  ],
+  "title": "EVSE-I",
+  "foldername": "EVSE-I",
+  "schfilename": "EVSE-I.json",
+  "schfilemtime": 1728971736991
+}
