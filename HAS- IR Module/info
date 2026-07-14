@@ -1,0 +1,308 @@
+{
+  "uuid": "de99acfec918b2fc4cc7daadd18fd4aa",
+  "path": "Offline/HAS- IR Module",
+  "name": "HAS- IR Module",
+  "content": "",
+  "created_at": "2024-05-25 19:12:18",
+  "updated_at": "2024-05-30 10:10:33",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "1b3f15765e47bb3b3784eb11b6f36dac",
+      "title": "HAS - III Schematics",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "2bdcd8e100d9440cafe670f0e2287fd6": 1,
+        "8b2500493ff5432d9a194f5867f0ac37": 8,
+        "1495b412382944088161eec03159d19c": 9,
+        "ee948127c13e4a3c961b6ea5f131b11d": 9,
+        "47b294a3864f4778b225758505249cb9": 9,
+        "68c40e5d251b45709ac8dfb95548909b": 9,
+        "42065096ae4a4d55a482c5c0d41a0ddb": 1,
+        "c3eac14cedd5437cbdfc688ad294bd81": 2,
+        "3222b9783c0c48a1a085e24f4875801b": 2,
+        "c4da539222f847c9a8464400c179a132": 1,
+        "1a873728c32345f494127aaf484d93ef": 1,
+        "716f4b96aedc47b2b1a8b918bddc2cd4": 2,
+        "173a3de505c14c4396483b6512a60f6d": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "2.2uF",
+          1,
+          "CAPACITOR-0.1UF-400V",
+          "C1",
+          {
+            "Supplier Part": "C26191",
+            "Supplier": "LCSC",
+            "Manufacturer": "ReliaPro",
+            "Manufacturer Part": "Capacitor15nf100v",
+            "Contributor": "Adolfo duarte rueda",
+            "spiceSymbolName": "CAPACITOR-0.1UF-400V 18*6MM /16MM",
+            "puuid": "7fd2bfb8148646bc92a32871f5fb4c60",
+            "uuid": "716f4b96aedc47b2b1a8b918bddc2cd4"
+          }
+        ],
+        [
+          "3.3uF",
+          1,
+          "CAPACITOR-0.1UF-400V",
+          "C2",
+          {
+            "Supplier Part": "C26191",
+            "Supplier": "LCSC",
+            "Manufacturer": "ReliaPro",
+            "Manufacturer Part": "Capacitor15nf100v",
+            "Contributor": "Adolfo duarte rueda",
+            "spiceSymbolName": "CAPACITOR-0.1UF-400V 18*6MM /16MM",
+            "puuid": "7fd2bfb8148646bc92a32871f5fb4c60",
+            "uuid": "716f4b96aedc47b2b1a8b918bddc2cd4"
+          }
+        ],
+        [
+          "1N4007-C84641",
+          9,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "D1,D2,D3,D4,D5,D6,D7,D8,D9",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Manufacturer": "星海",
+            "Manufacturer Part": "1N4007",
+            "Supplier Part": "C84641",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "1N4007-C84641",
+            "puuid": "c2803222ad4b48fb94db0de548a6280a",
+            "uuid": "47b294a3864f4778b225758505249cb9"
+          }
+        ],
+        [
+          "POWER_RELAY",
+          9,
+          "POWER_RELAY_833H-1C-S-5VDC",
+          "K1,K2,K3,K4,K5,K6,K7,K8,K9",
+          {
+            "Contributor": "l740416",
+            "timeStamp": "1473359738",
+            "sourceId": "3KIG20Ykh",
+            "Supplier Part": "893-833H-1C-S-5VDC",
+            "Supplier": "Mouser",
+            "spiceSymbolName": "POWER_RELAY",
+            "Manufacturer Part": "",
+            "puuid": "b07817c55be843dabaee1c91e5e40384",
+            "uuid": "68c40e5d251b45709ac8dfb95548909b"
+          }
+        ],
+        [
+          "BUZZER-PTH_KIT COPY",
+          1,
+          "BUZZER-12MM-KIT",
+          "LS1",
+          {
+            "Contributor": "tech download",
+            "spiceSymbolName": "BUZZER-PTH_KIT COPY",
+            "Manufacturer Part": "",
+            "puuid": "791bb120e9aa435cb062093f7e7e0eb5",
+            "uuid": "42065096ae4a4d55a482c5c0d41a0ddb"
+          }
+        ],
+        [
+          "330Ω",
+          9,
+          "RES-TH_BD2.7-L9.0-P13.00-D0.6",
+          "R1,R6,R7,R8,R9,R10,R11,R12,R13",
+          {
+            "Contributor": "lcsc",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2587065",
+            "Manufacturer": "SEI(Stackpole Electronics Inc.)",
+            "Manufacturer Part": "CF12GT330R",
+            "spiceSymbolName": "CF12GT330R",
+            "puuid": "d4f766196618402fb7552aabf5a41f64",
+            "uuid": "1495b412382944088161eec03159d19c"
+          }
+        ],
+        [
+          "200kOhm",
+          2,
+          "200K",
+          "R2,R5",
+          {
+            "catid": "20",
+            "link": "",
+            "Contributor": "Logic-IO",
+            "Supplier Part": "",
+            "Supplier": "",
+            "sim": "true",
+            "spiceSymbolName": "200kOhm",
+            "Manufacturer Part": "",
+            "puuid": "14d6f268d8c74bbf888ea66573379dcd",
+            "uuid": "c3eac14cedd5437cbdfc688ad294bd81"
+          }
+        ],
+        [
+          "2.2E RESISTANCE 1/2W",
+          2,
+          "2.2E RESISTANCE 1/2W",
+          "R3,R4",
+          {
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier Part": "",
+            "Supplier": "",
+            "link": "",
+            "Contributor": "pritams07",
+            "spiceSymbolName": "2.2E RESISTANCE 1/2W",
+            "puuid": "70b6fdb213464588bf3e8b687a014193",
+            "uuid": "3222b9783c0c48a1a085e24f4875801b"
+          }
+        ],
+        [
+          "BC547B",
+          9,
+          "BC547B_SPACED_PADS",
+          "T1,T2,T3,T4,T5,T6,T7,T8,T9",
+          {
+            "Contributor": "tamilselvan54",
+            "spiceSymbolName": "BC547B",
+            "Manufacturer Part": "",
+            "puuid": "f39b0b30462b42d1974b49509e827f38",
+            "uuid": "ee948127c13e4a3c961b6ea5f131b11d"
+          }
+        ],
+        [
+          "Hi-Link HLK-5M05",
+          1,
+          "HI-LINK_HLK-5M05",
+          "U1",
+          {
+            "Manufacturer": "Hi-Link",
+            "Manufacturer Part": "HLK-5M05",
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "skuip",
+            "spiceSymbolName": "Hi-Link HLK-5M05",
+            "puuid": "41ae525497fe4a86ad110b090a034674",
+            "uuid": "2bdcd8e100d9440cafe670f0e2287fd6"
+          }
+        ],
+        [
+          "TSOP18138",
+          1,
+          "SENSOR-TG_TSOP38236",
+          "U2",
+          {
+            "Supplier": "LCSC",
+            "Supplier Part": "C6339499",
+            "Manufacturer": "VISHAY(威世)",
+            "Manufacturer Part": "TSOP18138",
+            "Contributor": "lcsc",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "TSOP18138",
+            "puuid": "d2c5aeb27e064ac1b0dda5e05c9e0886",
+            "uuid": "1a873728c32345f494127aaf484d93ef"
+          }
+        ],
+        [
+          "_X001F_MSK-12D191P2T",
+          1,
+          "SW-TH_MSK-12D191P2T",
+          "U3",
+          {
+            "Contributor": "lcsc",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900016029",
+            "Manufacturer": "null",
+            "Manufacturer Part": "_x001F_MSK-12D191P2T",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "_X001F_MSK-12D191P2T",
+            "puuid": "402663787c1140f886efa8f1fd224551",
+            "uuid": "173a3de505c14c4396483b6512a60f6d"
+          }
+        ],
+        [
+          "terminal_TH_2",
+          8,
+          "TERMINAL_TH_2",
+          "U4,U5,U6,U8,U9,U10,U11,U13",
+          {
+            "catid": "20",
+            "link": "",
+            "Contributor": "ss98",
+            "Supplier Part": "",
+            "Supplier": "",
+            "spiceSymbolName": "terminal_TH_2",
+            "Manufacturer Part": "",
+            "puuid": "e2f65b41dbc746c39d6a612abbe82012",
+            "uuid": "8b2500493ff5432d9a194f5867f0ac37"
+          }
+        ],
+        [
+          "ESP32_DOIT_V1",
+          1,
+          "ESP32 DOIT DEVKIT 1",
+          "U7",
+          {
+            "Contributor": "surachai_123",
+            "Supplier Part": "",
+            "Supplier": "",
+            "Manufacturer Part": "TLP521-4GR",
+            "spiceSymbolName": "ESP32_DOIT_V1",
+            "puuid": "9affd2923d7a48f381f6a112a4abd2bd",
+            "uuid": "c4da539222f847c9a8464400c179a132"
+          }
+        ]
+      ],
+      "updateTime": 1717044033,
+      "createTime": 1716644539,
+      "histories": [],
+      "created_at": "2024-05-25 19:12:19",
+      "updated_at": "2024-05-30 10:10:33"
+    },
+    {
+      "uuid": "34cac4187028468fec9a2378f28ed787",
+      "puuid": "de99acfec918b2fc4cc7daadd18fd4aa",
+      "title": "PCB_HAS - III",
+      "filename": "PCB_HAS- III.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "7fd2bfb8148646bc92a32871f5fb4c60": 2,
+        "c2803222ad4b48fb94db0de548a6280a": 9,
+        "b07817c55be843dabaee1c91e5e40384": 9,
+        "d4f766196618402fb7552aabf5a41f64": 9,
+        "14d6f268d8c74bbf888ea66573379dcd": 2,
+        "70b6fdb213464588bf3e8b687a014193": 2,
+        "f39b0b30462b42d1974b49509e827f38": 9,
+        "d2c5aeb27e064ac1b0dda5e05c9e0886": 1,
+        "e2f65b41dbc746c39d6a612abbe82012": 8,
+        "9affd2923d7a48f381f6a112a4abd2bd": 1,
+        "41ae525497fe4a86ad110b090a034674": 1,
+        "791bb120e9aa435cb062093f7e7e0eb5": 1
+      },
+      "BOM": [],
+      "updateTime": 1717043334,
+      "createTime": 1716646641,
+      "histories": [],
+      "created_at": "2024-05-25 19:47:21",
+      "updated_at": "2024-05-30 09:58:54"
+    }
+  ],
+  "sort": [],
+  "title": "HAS- IR Module",
+  "foldername": "HAS- IR Module",
+  "schfilename": "HAS- IR Module.json",
+  "schfilemtime": 1717044033123
+}

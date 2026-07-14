@@ -1,4 +1,3 @@
-
 # ⚡ Smart EVSE (EV Charger) - Iteration 1
 
 A functional Level 1 EVSE (Electric Vehicle Supply Equipment) prototype utilizing Arduino-based control logic and real-time relay switching. This project represents the first step from studying industrial white-labeled charging systems to developing a custom, proprietary charging control board.
@@ -25,6 +24,27 @@ The system cycles through the standard EVSE states via an analog feedback loop:
 1. **State A (Disconnected):** Steady +12V DC on the Pilot line.
 2. **State B (Connected):** Vehicle drops voltage to +9V; EVSE begins PWM generation.
 3. **State C (Charging):** Vehicle drops voltage to +6V; Arduino triggers the power relay to energize the vehicle inlet.
+
+---
+
+## 💻 Firmware Architecture & Implementation
+
+The embedded application is built explicitly around an asynchronous, non-blocking state machine loop running on the ATmega328P architecture. 
+
+* **High-Speed Comparator Tracking:** Hardware interrupts monitor the feedback pin connected to the `TLV1805QDBVRQ1` comparator rail to capture active edge-triggering changes in the vehicle-side signaling plane instantly.
+* **Safer Fault Isolation:** The control code continuously evaluates real-time telemetry against predefined time bounds. If a state transition deviates from standard SAE J1772 tolerances, the firmware executes an immediate hardware trip sequence—de-energizing the mechanical drive transistors to isolate the vehicle connector loop cleanly.
+
+---
+
+## 📊 MATLAB Predictive Modeling & Simulation
+
+To mathematically validate the physical control loops and signaling integrity prior to final hardware fabrication, a comprehensive script-driven simulation environment was engineered in **MATLAB**:
+
+* **Control Pilot Waveform Integrity:** Simulated a $\pm12\text{V}$, 1 kHz PWM network to model signal attenuation, propagation delays, and exact impedance shifts ($12\text{V} \rightarrow 9\text{V} \rightarrow 6\text{V}$) across standard SAE J1772 equivalent vehicle networks (diode + variable resistor loads).
+* **Analog Interface Verification:** Modeled input scaling thresholds across the `TLV1805QDBVRQ1` rail comparator to track switching hysteresis and transient response performance when shifting high-voltage charging states safely into a standard $0\text{V}$ to $5\text{V}$ digital logic envelope.
+* **Transient Phase Analysis:** Evaluated the power delivery curve under simulated relay switching intervals, ensuring the Mean Well power stage and transistor buffers handle localized switching flyback anomalies seamlessly.
+
+The analytical validation data scripts are fully included under the `/simulation` directory within this repository.
 
 ---
 

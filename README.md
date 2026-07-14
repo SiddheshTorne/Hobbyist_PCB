@@ -1,27 +1,29 @@
-# 🔧 R&D Embedding and Prototyping
+# 🔧 Hobbyist Projects: R&D Embedding & Prototyping
 
-Welcome to my central repository documenting the development and design files for my custom PCB projects. These engineering prototypes were developed across **2024 and 2025**, representing a rigorous integration of mechanical hardware constraints, firmware control loops, and hardware-software co-design.
+Welcome to my central repository documenting the development, firmware architecture, and design files for my custom PCB projects. These engineering prototypes were developed across **2024 and 2025**, representing a rigorous integration of mechanical hardware constraints, firmware control loops, and hardware-software co-design.
 
-New hardware iterations, custom layouts, and optimization updates will be uploaded at a steady rate. Moving forward, upcoming projects will be deployed using a complete R&D pipeline—combining physical prototype files alongside their respective mathematical simulations and theoretical research documentation.
+Every system hosted in this workspace is approached with a comprehensive systemic view—bridging the gap between a foundational background in Mechatronics and specialized Embedded Systems to deploy complete, publication-ready R&D pipelines.
 
 ---
 
 ## 📂 Repository Architecture
 
-This repository is modularly structured to separate physical hardware iterations, software control loops, and theoretical research:
+This repository is modularly structured into independent engineering directories separating physical hardware layers, source code, and analytical validation profiles:
 
-* **[📁 Evse 1 pcb file](./Evse%201%20pcb%20file)** — Complete hardware layout, Bill of Materials (BOM), and firmware for the first functional, Arduino-driven Level 2 AC EV Charger prototype. (Engineered in October 2024).
-* **[📁 simulation](./simulation)** — MATLAB/Simulink models mapping out transient states, signal integrity, and the mathematical control loops behind vehicle handshakes. *(Coming Soon)*
-* **[📁 research_documentation](./research_documentation)** — Academic drafts, IEEE-formatted technical manuscripts, and data compiled for research publication. *(Coming Soon)*
+* **[📁 EVSE-Iteration_1](./EVSE-Iteration_1)** — Complete hardware layout, Bill of Materials (BOM), firmware, and verification profiles for the first functional, Arduino-driven Level 2 AC EV Charger bench prototype. (Engineered in October 2024).
+* **[📁 HAS-IR_Module](./HAS-IR_Module)** — Hardware design assets and firmware for an ESP32-powered home automation node featuring integrated 38kHz IR carrier decoding, tactile button interrupts, state-saving preferences, and a 4-stage interlocking fan relay control matrix.
 
 ---
 
-## 🛠️ Engineering Methodology & Pipeline
+## 🚀 Active R&D Additions & Updates
 
-Every project hosted in this workspace is approached with a comprehensive systemic view—bridging the gap between a foundational background in Mechatronics and specialized Embedded Systems. 
+### 🔌 EVSE Validation
+The core control pilot loop logic has been mathematically validated via script-driven simulations. The predictive waveforms map the exact diode-attenuated signaling voltages ($12\text{V} \rightarrow 9\text{V} \rightarrow 6\text{V}$) across variable vehicle impedances to guarantee standard compliance before moving to my proprietary **Iteration 2** PCB design.
+
+### 🏠 Home Automation System (HAS) Expansion
+The newest layout addition introduces the **HAS-III Grid**. Controlled by an ESP32 microdevice running concurrent background task handlers, it supports local physical mechanical button overrides and direct cloud provisioning frameworks over BLE utilizing the Espressif RainMaker IoT architecture. It features a critical hardware timing interlock loop to eliminate severe transformer line phase overlap during multi-capacitor fan speed regulation.
 
 ---
 
 ### 🙌 Thank You!
-Thank you for taking the time to explore my repository. Your interest means a lot—stay tuned for the **Iteration 2** repository release!
-
+Thank you for taking the time to explore my engineering repository. Stay tuned for further documentation updates and upcoming hardware releases!
